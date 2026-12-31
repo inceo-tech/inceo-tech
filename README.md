@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/inceo-tech/InceoMusic/main/assets/icon/icon.png" alt="Inceo Tech Logo" width="120" height="120" />
+
 # Hi there, I'm Manish Khator 👋
 
 ### Independent Musical Artist, Singer & Composer · Founder of *Dark Note Media* · Creator of **Inceo Music**
@@ -40,7 +42,6 @@ Before building apps under **Inceo Tech**, I began my journey as an independent 
 ## 🌐 Connect & Updates
 
 - **Official Website:** [manishkhator.netlify.app](https://manishkhator.netlify.app)
-- **More Info:** [manishkhatorinfo.odoo.com](https://manishkhatorinfo.odoo.com/home)
 - **Telegram Channel (Apps, APKs & Updates):** [t.me/inceo_tech](https://t.me/inceo_tech)
 - **YouTube:** [@manishkhatorofficial](https://www.youtube.com/@manishkhatorofficial)
 - **Instagram:** [@manishkhator_](https://www.instagram.com/manishkhator_)
