@@ -4,7 +4,7 @@
 
 <br />
 
-[![Inceo Music Site](https://img.shields.io/badge/Inceo%20Music-Official%20Site-9B3598?style=for-the-badge&logo=musicbrainz&logoColor=white)](https://inceo-tech.github.io/inceomusic.github.io/)
+[![Inceo Music Site](https://img.shields.io/badge/Inceo%20Music-Official%20Site-9B3598?style=for-the-badge&logo=musicbrainz&logoColor=white)](https://inceomusic.github.io/)
 [![Website](https://img.shields.io/badge/Website-manishkhator.netlify.app-FF2E63?style=for-the-badge&logo=googlechrome&logoColor=white)](https://manishkhator.netlify.app)
 [![Telegram](https://img.shields.io/badge/Telegram-@inceo__tech-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/inceo_tech)
 [![YouTube](https://img.shields.io/badge/YouTube-@manishkhatorofficial-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@manishkhatorofficial)
