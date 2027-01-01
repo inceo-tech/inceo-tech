@@ -42,7 +42,7 @@
         <li>Synced lyrics, EQ, audio effects, mini player &amp; dark glass UI</li>
       </ul>
       <a href="https://github.com/inceo-tech/InceoMusic/releases/latest">
-        <img src="https://img.shields.io/badge/Download-v0.5.2%20(EXE)-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Download Windows v0.5.2" />
+        <img src="https://img.shields.io/badge/Download-v0.5.3%20(EXE)-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Download Windows v0.5.3" />
       </a>
     </td>
     <td width="50%" valign="top">
