@@ -50,10 +50,10 @@
       <p>Clean, fast Jetpack Compose YouTube Music client for Android 8.0+ (<code>arm64-v8a</code>).</p>
       <ul>
         <li>Dynamic cover-art UI, word/line-synced lyrics &amp; share cards</li>
-        <li>Downloads, widgets, Cast support &amp; themed monochrome icon</li>
+        <li>Brutalist theme preset, downloads, widgets &amp; themed icon</li>
       </ul>
       <a href="https://github.com/inceo-tech/InceoMusic-Mobile/releases/latest">
-        <img src="https://img.shields.io/badge/Download-v0.0.3%20(APK)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Download Android v0.0.3" />
+        <img src="https://img.shields.io/badge/Download-v0.0.4%20(APK)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Download Android v0.0.4" />
       </a>
     </td>
   </tr>
